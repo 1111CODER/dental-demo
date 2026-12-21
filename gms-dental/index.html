@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dental clinic GMS — სტომატოლოგიური კლინიკა, თბილისი</title>
+<meta name="description" content="Dental clinic GMS (ჯი ემ ეს) — სტომატოლოგიური კლინიკა, ვიქტორ კუპრაძის ქუჩა 74/2, თბილისი. ჩაწერა WhatsApp-ით.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f3f1;--bg2:#ece9e5;--white:#fff;--ink:#2c2723;--text:#423b36;--muted:#7a7069;--line:#ddd7d0;
+  --gold:#e3c68f;--gold-h:#d9b877;--kicker:#9c7f4a;--dark:#2c2723;--dark2:#36302b;--warn:#a5521b;
+  --r:14px;--max:1180px;--shadow:0 18px 50px rgba(44,39,35,.14)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.72 "Fira Sans","Noto Sans Georgian",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html[lang="ka"] body{font-family:"Noto Sans Georgian","Fira Sans",system-ui,sans-serif}
+h1,h2,h3{margin:0;color:var(--ink);letter-spacing:-.01em}
+h1,h2{font-weight:300;line-height:1.12}
+h3{font-weight:400;font-size:21px;line-height:1.25}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.ph{background:linear-gradient(135deg,#d9d2ca,#e9e4de);color:#8a7f76;display:grid;place-items:center;font-size:13px;text-align:center;padding:10px;border-radius:var(--r)}
+[data-ru],[data-en]{display:none}
+html[lang="ru"] [data-ka],html[lang="en"] [data-ka]{display:none}
+html[lang="ru"] [data-ru]{display:revert}
+html[lang="en"] [data-en]{display:revert}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:background .15s,border-color .15s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-h)}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-dark:hover{background:#000}
+
+.kicker{display:flex;align-items:center;gap:12px;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--kicker);margin-bottom:16px}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+.center .kicker{justify-content:center}
+html[lang="ka"] .kicker,html[lang="ka"] .hero .type,html[lang="ka"] nav.links a,html[lang="ka"] footer h3{letter-spacing:.02em;text-transform:none}
+
+header{position:fixed;inset:0 0 auto;z-index:40;background:rgba(36,32,29,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-width:0}
+.logo svg{width:28px;height:28px;color:var(--gold);flex:none}
+.logo b{font-weight:600;letter-spacing:.08em;font-size:14px;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav.links{display:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px}
+nav.links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+nav.links a:hover{background:rgba(255,255,255,.12);color:#fff}
+.hright{display:flex;align-items:center;gap:10px}
+.lang{display:flex;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;font:600 11.5px/1 inherit;color:rgba(255,255,255,.75);padding:7px 9px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+header .btn{display:none;min-height:40px;padding:0 18px;font-size:13px}
+
+.hero{position:relative;min-height:640px;display:flex;align-items:center;color:#fff;overflow:hidden;background:#2c2723}
+.hero-bg{position:absolute;inset:0;border-radius:0;background:linear-gradient(135deg,#4a423b,#2c2723);color:rgba(255,255,255,.35)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,24,21,.88) 0%,rgba(28,24,21,.55) 55%,rgba(28,24,21,.25) 100%)}
+.hero .arc{position:absolute;left:-40px;top:90px;width:340px;height:420px;z-index:1;opacity:.5;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:110px;padding-bottom:110px}
+.hero .type{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,76px);margin:14px 0 18px;max-width:14ch}
+.hero h1 span{display:block;color:var(--gold)}
+.hmeta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:rgba(255,255,255,.82)}
+.hmeta b{color:#fff;font-weight:600}
+.stars{color:var(--gold);letter-spacing:1px}
+.open{display:inline-flex;align-items:center;gap:8px}
+.open::before{content:"";width:8px;height:8px;border-radius:50%;background:#7fd19b;box-shadow:0 0 0 4px rgba(127,209,155,.18)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.emerg{display:inline-flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:22px;padding:10px 18px;border:1px solid rgba(227,198,143,.6);border-radius:999px;font-size:14px;color:#fff;background:rgba(227,198,143,.1)}
+.emerg a{color:var(--gold);font-weight:600;text-decoration:none}
+
+section{padding:72px 0;scroll-margin-top:64px}
+.s-white{background:#fff}
+.s-alt{background:var(--bg2)}
+.head{margin-bottom:36px;max-width:680px}
+.center .head{margin-left:auto;margin-right:auto;text-align:center}
+.head h2{font-size:clamp(32px,4.6vw,48px)}
+.head p{margin:14px 0 0;color:var(--muted)}
+
+.about{display:grid;gap:36px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:28px}
+.fact{border-top:1px solid var(--line);padding:16px 0 18px}
+.fact b{display:block;font-weight:400;font-size:18px;color:var(--ink);line-height:1.3}
+.fact small{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.45}
+.about .ph{aspect-ratio:5/4}
+.about h2{font-size:clamp(32px,4.6vw,48px)}
+
+.cols{display:grid;gap:8px 36px}
+.col{padding:26px 0 12px}
+.col h3{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--ink)}
+.col h3 svg{width:22px;height:22px;color:var(--kicker);flex:none;stroke-width:1.4}
+.row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.row .p{font-weight:500;color:var(--ink);white-space:nowrap;text-align:right}
+.row .p.ask{font-weight:400;color:var(--muted);white-space:normal;flex:0 0 44%}
+.demo-tag{display:inline-block;font-size:11px;font-weight:600;color:var(--warn);border:1px dashed #d6a37c;border-radius:999px;padding:0 8px;margin-top:4px;background:#fbf4ee}
+.note{margin:26px 0 0;font-size:14px;color:var(--muted)}
+.note b{color:var(--ink);font-weight:500}
+.example{margin-top:34px;padding:22px 24px;border:1px dashed #cfc5ba;border-radius:var(--r);color:var(--muted);background:var(--bg)}
+.example h3{font-size:14px;font-weight:600;letter-spacing:.04em;margin-bottom:12px;color:var(--muted)}
+.example ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.example li{font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:5px 14px;background:#fff}
+.more-cta{text-align:center;margin-top:40px}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gallery .ph{aspect-ratio:4/3}
+.gallery .ph:first-child{grid-column:span 2;aspect-ratio:16/9}
+
+.s-dark{background:linear-gradient(135deg,#423b35 0%,#2c2723 70%);color:rgba(255,255,255,.82)}
+.s-dark h2{color:#fff}
+.s-dark .kicker{color:var(--gold)}
+.gpill{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-size:14px}
+.gpill b{font-weight:600}
+.reviews{display:grid;gap:16px}
+.rev{border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:24px;background:rgba(255,255,255,.04)}
+.rev p{margin:12px 0 18px;font-size:15px;line-height:1.7}
+.rev .who{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);font-size:14px}
+.rev .who b{color:#fff;font-weight:500}
+.lg{font-size:10.5px;font-weight:600;letter-spacing:.08em;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:1px 8px;color:rgba(255,255,255,.7)}
+.s-dark .more{display:inline-block;margin-top:28px;color:var(--gold);text-decoration:none;font-weight:500}
+
+.visit{display:grid;gap:36px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:12px 0;border-top:1px solid var(--line)}
+.hours td+td{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--ink);font-weight:600}
+.addr{font-size:18px;color:var(--ink);margin:0}
+.entr{margin:6px 0 0;color:var(--muted);font-size:14.5px}
+.map{aspect-ratio:16/11;margin-top:20px}
+
+footer{background:var(--dark2);color:rgba(255,255,255,.7);padding:56px 0 120px;font-size:14px}
+footer .grid{display:grid;gap:28px}
+footer h3{color:#fff;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--gold)}
+.soc{display:flex;gap:10px;margin-top:12px}
+.soc a{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:13px}
+.demo{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:rgba(255,255,255,.55)}
+.demo p{margin:3px 0}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1.3fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(245,243,241,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.mbar .btn{min-height:48px;padding:0 12px;font-size:14px}
+.fab{display:none;position:fixed;right:22px;bottom:22px;z-index:30;align-items:center;gap:10px;background:var(--dark);color:#fff;border-radius:999px;padding:13px 20px;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.fab svg{width:18px;height:18px;color:var(--gold)}
+
+@media (min-width:640px){
+  .reviews{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  nav.links,header .btn{display:inline-flex}
+  .hero{min-height:760px}
+  section{padding:104px 0}
+  .about{grid-template-columns:1.05fr 1fr;align-items:center;gap:64px}
+  .cols{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  .gallery .ph:first-child{grid-row:span 2;aspect-ratio:auto}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .visit{grid-template-columns:1fr 1.25fr;gap:64px}
+  footer .grid{grid-template-columns:1.4fr 1fr 1fr}
+  footer{padding-bottom:40px}
+  .mbar{display:none}
+  .fab{display:inline-flex}
+}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r);display:block}
+.gallery img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);display:block}
+.gallery img:first-child{grid-column:span 2;aspect-ratio:16/9}
+.demo-head{display:inline-block;margin-top:14px}
+.equip{margin:10px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+.docs{display:grid;gap:16px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.doc b{display:block;font-weight:400;font-size:20px;color:var(--ink)}
+.doc span{display:block;color:var(--kicker);font-size:14px;margin-top:4px}
+.src{font-size:12.5px;color:var(--muted);margin-top:14px}
+.src a{color:var(--kicker)}
+.map{border:0;width:100%;border-radius:var(--r)}
+@media (min-width:960px){
+  .gallery img:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .docs{grid-template-columns:repeat(3,1fr)}
+}
+.open.closed::before{background:#b9aea4;box-shadow:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5c-1.6-1.4-4.4-2-6.3-.4C3.6 6.8 4.4 10 5.3 12.5c.8 2.2 1 6.5 2.6 7.3 1.7.8 2-3.4 2.6-5 .4-1 2.6-1 3 0 .6 1.6.9 5.8 2.6 5 1.6-.8 1.8-5.1 2.6-7.3.9-2.5 1.7-5.7-.4-7.4-1.9-1.6-4.7-1-6.3.4z"/></svg><b>Dental clinic GMS</b></a>
+    <nav class="links">
+      <a href="#services"><span data-ka>მომსახურება</span><span data-ru>Услуги</span><span data-en>Services</span></a>
+      <a href="#clinic"><span data-ka>კლინიკა</span><span data-ru>Клиника</span><span data-en>Clinic</span></a>
+      <a href="#reviews"><span data-ka>შეფასებები</span><span data-ru>Отзывы</span><span data-en>Reviews</span></a>
+      <a href="#visit"><span data-ka>კონტაქტი</span><span data-ru>Контакты</span><span data-en>Contact</span></a>
+    </nav>
+    <div class="hright">
+      <div class="lang" role="group" aria-label="Language"><button data-l="ka" aria-pressed="true">ქარ</button><button data-l="ru" aria-pressed="false">RU</button><button data-l="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-gold wa" href="https://wa.me/995599586900" target="_blank" rel="noopener"><span data-ka>ჩაწერა</span><span data-ru>Записаться</span><span data-en>Book</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="hero-img" src="img/reception_01.jpg" alt="Dental clinic GMS — მისაღები" fetchpriority="high">
+  <svg class="arc" viewBox="0 0 340 420" fill="none" aria-hidden="true"><path d="M330 10C120 30 10 160 20 290c6 70 60 115 150 120" stroke="#fff" stroke-width="1"/></svg>
+  <div class="wrap">
+    <div class="type"><span data-ka>სტომატოლოგიური კლინიკა · თბილისი</span><span data-ru>Стоматологическая клиника · Тбилиси</span><span data-en>Dental clinic · Tbilisi</span></div>
+    <h1>Dental clinic <span>GMS</span></h1>
+    <div class="hmeta">
+      <span><span class="stars">★★★★★</span> <b>4,9</b> · 100 <span data-ka>შეფასება Google-ზე</span><span data-ru>отзывов в Google</span><span data-en>Google reviews</span></span>
+      <span class="open" id="open"></span>
+    </div>
+    <div class="cta">
+      <a class="btn btn-gold wa" href="https://wa.me/995599586900" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4z"/></svg><span data-ka>ჩაწერა WhatsApp-ით</span><span data-ru>Записаться в WhatsApp</span><span data-en>Book via WhatsApp</span></a>
+      <a class="btn btn-ghost" href="tel:+995599586900"><span data-ka>დარეკვა</span><span data-ru>Позвонить</span><span data-en>Call</span></a>
+    </div>
+    <div class="emerg"><span><span data-ka>გადაუდებელი დახმარება</span><span data-ru>Экстренная помощь</span><span data-en>Emergency care</span></span><a href="tel:+995599586900">+995 599 58 69 00</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="kicker"><span data-ka>კლინიკის შესახებ</span><span data-ru>О клинике</span><span data-en>About the clinic</span></div>
+      <h2>Dental clinic GMS</h2>
+      <p style="margin:18px 0 0;color:var(--muted)"><span data-ka>სტომატოლოგიური კლინიკა ვიქტორ კუპრაძის ქუჩაზე. ჩაეწერეთ კონსულტაციაზე WhatsApp-ით ან ტელეფონით.</span><span data-ru>Стоматологическая клиника на улице Виктора Купрадзе. Запишитесь на консультацию в WhatsApp или по телефону.</span><span data-en>Dental clinic on Viktor Kupradze street. Book a consultation via WhatsApp or by phone.</span></p>
+      <div class="facts">
+        <div class="fact"><b>4,9 ★ · 100</b><small><span data-ka>შეფასება Google Maps-ზე</span><span data-ru>Оценка в Google Maps</span><span data-en>Rating on Google Maps</span></small></div>
+        <div class="fact"><b><span data-ka>კვირაში 7 დღე</span><span data-ru>7 дней в неделю</span><span data-en>7 days a week</span></b><small><span data-ka>ორშ–კვ 11:00–18:00</span><span data-ru>пн–вс 11:00–18:00</span><span data-en>Mon–Sun 11:00–18:00</span></small></div>
+        <div class="fact"><b><span data-ka>ბარათით და NFC-ით</span><span data-ru>Картой и NFC</span><span data-en>Cards and NFC</span></b><small><span data-ka>გადახდა</span><span data-ru>Оплата</span><span data-en>Payment</span></small></div>
+        <div class="fact"><b><span data-ka>ეტლით მისასვლელი</span><span data-ru>Доступно для колясок</span><span data-en>Wheelchair accessible</span></b><small><span data-ka>შესასვლელი, ადგილები, პარკინგი, ტუალეტი</span><span data-ru>Вход, места, парковка, туалет</span><span data-en>Entrance, seating, parking, restroom</span></small></div>
+        <div class="fact"><b><span data-ka>უფასო პარკინგი</span><span data-ru>Бесплатная парковка</span><span data-en>Free parking</span></b><small><span data-ka>ადგილზე და ქუჩაში</span><span data-ru>Своя и на улице</span><span data-en>On-site and on the street</span></small></div>
+        <div class="fact"><b><span data-ka>რეკომენდებულია წინასწარი ჩაწერა</span><span data-ru>Рекомендуется предварительная запись</span><span data-en>Appointment recommended</span></b><small><span data-ka>WhatsApp ან ტელეფონი</span><span data-ru>WhatsApp или телефон</span><span data-en>WhatsApp or phone</span></small></div>
+      </div>
+    </div>
+    <img src="img/reception_02.jpg" alt="Dental clinic GMS — მისაღები" loading="lazy">
+  </div>
+</section>
+
+<section class="s-white" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker"><span data-ka>მომსახურება</span><span data-ru>Наши услуги</span><span data-en>Our services</span></div>
+      <h2><span data-ka>მომსახურება და ფასები</span><span data-ru>Услуги и цены</span><span data-en>Services and prices</span></h2>
+      <span class="demo-tag demo-head"><span data-ka>დემო: აქ იქნება თქვენი ფასები</span><span data-ru>демо: здесь будут ваши цены</span><span data-en>demo: your prices will be here</span></span>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <h3><span data-ka>თერაპია</span><span data-ru>Терапия</span><span data-en>Therapy</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-1.4-1.2-3.8-1.7-5.4-.3C4.8 7.2 5.5 10 6.3 12.1c.7 1.9.9 5.6 2.2 6.3 1.5.7 1.7-2.9 2.2-4.3.4-.9 2.2-.9 2.6 0 .5 1.4.8 5 2.2 4.3 1.4-.7 1.5-4.4 2.2-6.3.8-2.1 1.5-4.9-.3-6.4C15.8 4.3 13.4 4.8 12 6z"/></svg></h3>
+        <div class="row"><span><span data-ka>კოსმეტიკური სტომატოლოგია</span><span data-ru>Косметическая стоматология</span><span data-en>Cosmetic dentistry</span></span><span class="p ask"><span data-ka>ფასი — დააზუსტეთ</span><span data-ru>Цена — уточняйте</span><span data-en>Price on request</span></span></div>
+        <div class="row"><span><span data-ka>სედატიური სტომატოლოგია</span><span data-ru>Стоматология под седацией</span><span data-en>Sedation dentistry</span></span><span class="p ask"><span data-ka>ფასი — დააზუსტეთ</span><span data-ru>Цена — уточняйте</span><span data-en>Price on request</span></span></div>
+        <div class="row"><span><span data-ka>გადაუდებელი დახმარება</span><span data-ru>Экстренная помощь</span><span data-en>Emergency care</span></span><span class="p ask"><span data-ka>ფასი — დააზუსტეთ</span><span data-ru>Цена — уточняйте</span><span data-en>Price on request</span></span></div>
+      </div>
+      <div class="col">
+        <h3><span data-ka>ბავშვთა სტომატოლოგია</span><span data-ru>Детская стоматология</span><span data-en>Children's dentistry</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg></h3>
+        <div class="row"><span><span data-ka>პედიატრიული დახმარება</span><span data-ru>Педиатрическая помощь</span><span data-en>Pediatric care</span></span><span class="p ask"><span data-ka>ფასი — დააზუსტეთ</span><span data-ru>Цена — уточняйте</span><span data-en>Price on request</span></span></div>
+      </div>
+    </div>
+    <p class="note"><b><span data-ka>საბოლოო ფასი დგინდება კონსულტაციაზე.</span><span data-ru>Окончательная стоимость определяется на консультации.</span><span data-en>The final price is set at the consultation.</span></b></p>
+    <p class="src"><span data-ka>მომსახურების წყარო: კლინიკის ბარათი <a href="https://www.google.com/maps/place/data=!4m2!3m1!1s0x40441342c6677cdb:0x61934b3e4deca02" target="_blank" rel="noopener">Google Maps-ზე</a> (განყოფილება „შეთავაზებები“).</span><span data-ru>Источник перечня: карточка клиники в <a href="https://www.google.com/maps/place/data=!4m2!3m1!1s0x40441342c6677cdb:0x61934b3e4deca02" target="_blank" rel="noopener">Google Maps</a> (раздел «Предложения»).</span><span data-en>Source of the list: the clinic's <a href="https://www.google.com/maps/place/data=!4m2!3m1!1s0x40441342c6677cdb:0x61934b3e4deca02" target="_blank" rel="noopener">Google Maps</a> listing (“Offerings”).</span></p>
+
+    <div class="example">
+      <h3><span data-ka>სავარაუდო ჩამონათვალი, ზუსტდება</span><span data-ru>Примерный перечень, уточняется</span><span data-en>Approximate list, to be confirmed</span></h3>
+      <ul>
+        <li><span data-ka>კონსულტაცია</span><span data-ru>Консультация</span><span data-en>Consultation</span></li>
+        <li><span data-ka>კბილის ამოღება</span><span data-ru>Удаление зуба</span><span data-en>Tooth extraction</span></li>
+        <li><span data-ka>გვირგვინები</span><span data-ru>Коронки</span><span data-en>Crowns</span></li>
+        <li><span data-ka>ბრეკეტები</span><span data-ru>Брекеты</span><span data-en>Braces</span></li>
+        <li><span data-ka>გათეთრება</span><span data-ru>Отбеливание</span><span data-en>Whitening</span></li>
+      </ul>
+    </div>
+    <div class="more-cta"><a class="btn btn-dark wa" href="https://wa.me/995599586900" target="_blank" rel="noopener"><span data-ka>კონსულტაციაზე ჩაწერა</span><span data-ru>Записаться на консультацию</span><span data-en>Book a consultation</span></a></div>
+  </div>
+</section>
+
+<section class="s-alt" id="clinic">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker"><span data-ka>კლინიკა</span><span data-ru>Клиника</span><span data-en>Clinic</span></div>
+      <h2><span data-ka>მისაღები</span><span data-ru>Ресепшен</span><span data-en>Reception</span></h2>
+    </div>
+    <div class="gallery">
+      <img src="img/reception_01.jpg" alt="მისაღები" loading="lazy">
+      <img src="img/reception_02.jpg" alt="მისაღები" loading="lazy">
+      <img src="img/reception_03.jpg" alt="მისაღები" loading="lazy">
+    </div>
+    <p class="src"><span data-ka>ფოტოები: კლინიკის Google Maps ბარათიდან.</span><span data-ru>Фото: из карточки клиники в Google Maps.</span><span data-en>Photos: from the clinic's Google Maps listing.</span></p>
+  </div>
+</section>
+
+<section class="s-dark" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker"><span data-ka>შეფასებები</span><span data-ru>Отзывы</span><span data-en>Reviews</span></div>
+      <h2><span data-ka>რას ამბობენ პაციენტები</span><span data-ru>Что говорят пациенты</span><span data-en>What patients say</span></h2>
+      <div class="gpill"><b>Google</b> 4,9 <span class="stars">★</span> · 100 <span data-ka>შეფასება</span><span data-ru>отзывов</span><span data-en>reviews</span></div>
+    </div>
+    <div class="reviews">
+      <div class="rev"><span class="stars">★★★★★</span><p>ძალიან საყვარელი, თბილი და მეგობრული გარემო, სასიამოვნო და დადებითი გუნდი. გირჩევთ ყველას</p><div class="who"><b>Ika K.</b><span class="lg">KA</span></div></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>არაჩვეულებრივი გუნდი ,თბილი ,მეგობრული გარემო და რაც მთავარია პროფესიონალები თავის საქმეში !  ვუწევ სრულ რეკომენდაციას🫶</p><div class="who"><b>Qristi B.</b><span class="lg">KA</span></div></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>ძალიან მადლობელი ვარ მიღებული მომსახურებით❤️ ყველანი ძალიან კარგები ხართ ❤️</p><div class="who"><b>Lamara N.</b><span class="lg">KA</span></div></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>ნამდვილად კარგი კლინიკაა, მადლობა! 🫶🏻🙌🏻</p><div class="who"><b>Maia A.</b><span class="lg">KA</span></div></div>
+      <div class="rev"><span class="stars">★★★★★</span><p>დიდი მადლობა თქვენ გუნდს❤️❤️❤️</p><div class="who"><b>Konstantine K.</b><span class="lg">KA</span></div></div>
+    </div>
+    <a class="more" href="https://www.google.com/maps/place/data=!4m2!3m1!1s0x40441342c6677cdb:0x61934b3e4deca02" target="_blank" rel="noopener"><span data-ka>ყველა შეფასება Google-ზე ↗</span><span data-ru>Все отзывы в Google ↗</span><span data-en>All reviews on Google ↗</span></a>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit">
+    <div>
+      <div class="kicker"><span data-ka>სამუშაო საათები</span><span data-ru>Часы работы</span><span data-en>Opening hours</span></div>
+      <table class="hours" id="hours">
+        <tr><td><span data-ka>ორშაბათი</span><span data-ru>Понедельник</span><span data-en>Monday</span></td><td>11:00–18:00</td></tr>
+        <tr><td><span data-ka>სამშაბათი</span><span data-ru>Вторник</span><span data-en>Tuesday</span></td><td>11:00–18:00</td></tr>
+        <tr><td><span data-ka>ოთხშაბათი</span><span data-ru>Среда</span><span data-en>Wednesday</span></td><td>11:00–18:00</td></tr>
+        <tr><td><span data-ka>ხუთშაბათი</span><span data-ru>Четверг</span><span data-en>Thursday</span></td><td>11:00–18:00</td></tr>
+        <tr><td><span data-ka>პარასკევი</span><span data-ru>Пятница</span><span data-en>Friday</span></td><td>11:00–18:00</td></tr>
+        <tr><td><span data-ka>შაბათი</span><span data-ru>Суббота</span><span data-en>Saturday</span></td><td>11:00–18:00</td></tr>
+        <tr><td><span data-ka>კვირა</span><span data-ru>Воскресенье</span><span data-en>Sunday</span></td><td>11:00–18:00</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="kicker"><span data-ka>როგორ მიგვაგნოთ</span><span data-ru>Как нас найти</span><span data-en>How to find us</span></div>
+      <p class="addr">ვიქტორ კუპრაძის ქუჩა 74/2 (ვიქტორ კუპრაძის 74 კორ2), 0163 თბილისი</p>
+      <p class="entr"><span data-ka>ეტლით მისასვლელი შესასვლელი (აღნიშნულია ბარათში); სართული მითითებული არ არის.</span><span data-ru>Вход, доступный для колясок (отмечено в карточке); этаж не указан.</span><span data-en>Wheelchair-accessible entrance (as marked in the listing); floor not specified.</span></p>
+      <iframe class="map" title="Dental clinic GMS — map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%E1%83%95%E1%83%98%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0+%E1%83%99%E1%83%A3%E1%83%9E%E1%83%A0%E1%83%90%E1%83%93%E1%83%96%E1%83%98%E1%83%A1+%E1%83%A5%E1%83%A3%E1%83%A9%E1%83%90+74%2F2,+0163+Tbilisi&amp;output=embed" style="aspect-ratio:16/11;margin-top:20px"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><h3>Dental clinic GMS</h3><p style="margin:0">ვიქტორ კუპრაძის ქუჩა 74/2, 0163 თბილისი</p></div>
+      <div><h3><span data-ka>კონტაქტი</span><span data-ru>Контакты</span><span data-en>Contact</span></h3><a href="tel:+995599586900">+995 599 58 69 00</a></div>
+      <div><h3><span data-ka>ჩაწერა</span><span data-ru>Запись</span><span data-en>Booking</span></h3><a class="wa" href="https://wa.me/995599586900" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+    </div>
+    <div class="demo">
+      <p data-ka>დემო-კონცეფცია, მომზადებულია Codenger-ის მიერ. წავშლით პირველივე თხოვნისთანავე.</p>
+      <p data-ru>Демо-концепт, подготовлен Codenger. Удалим по первой просьбе.</p>
+      <p data-en>Demo concept prepared by Codenger. We will remove it on first request.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="fab wa" href="https://wa.me/995599586900" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-ka>მოგვწერეთ</span><span data-ru>Напишите нам</span><span data-en>Message us</span></a>
+<div class="mbar">
+  <a class="btn btn-gold wa" href="https://wa.me/995599586900" target="_blank" rel="noopener"><span>WhatsApp</span></a>
+  <a class="btn btn-dark" href="tel:+995599586900"><span data-ka>დარეკვა</span><span data-ru>Позвонить</span><span data-en>Call</span></a>
+</div>
+
+<script>
+(function(){
+  // часы из карточки Google Maps: [пн..вс], минуты от полуночи
+  var H=[[660,1080],[660,1080],[660,1080],[660,1080],[660,1080],[660,1080],[660,1080]];
+  var WA={ka:"გამარჯობა, მინდა კონსულტაციაზე ჩაწერა",ru:"Здравствуйте, хочу записаться на консультацию",en:"Hello, I'd like to book a consultation"};
+  var T={ka:{o:"ღიაა {t}-მდე",c:"დაკეტილია · გაიხსნება {t}-ზე"},ru:{o:"Открыто до {t}",c:"Закрыто · откроется в {t}"},en:{o:"Open until {t}",c:"Closed · opens at {t}"}};
+  var h=document.documentElement,bs=document.querySelectorAll('.lang button');
+  var now=new Date(Date.now()+(4*60+new Date().getTimezoneOffset())*6e4),d=(now.getDay()+6)%7,m=now.getHours()*60+now.getMinutes();
+  function f(x){return ('0'+Math.floor(x/60)).slice(-2)+':'+('0'+x%60).slice(-2)}
+  function upd(l){
+    var el=document.getElementById('open'),t=H[d],s;
+    if(t&&m>=t[0]&&m<t[1]){s=T[l].o.replace('{t}',f(t[1]));el.classList.remove('closed')}
+    else{var n=(t&&m<t[0])?t[0]:H[(d+1)%7][0];s=T[l].c.replace('{t}',f(n));el.classList.add('closed')}
+    el.textContent=s;
+    document.querySelectorAll('.wa').forEach(function(a){a.href='https://wa.me/995599586900?text='+encodeURIComponent(WA[l])});
+  }
+  function set(l){h.lang=l;bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});try{localStorage.setItem('lang',l)}catch(e){}upd(l)}
+  bs.forEach(function(b){b.onclick=function(){set(b.dataset.l)}});
+  var s;try{s=localStorage.getItem('lang')}catch(e){}set(s==='ru'||s==='en'?s:'ka');
+  var r=document.querySelectorAll('#hours tr')[d];if(r)r.className='today';
+})();
+</script>
+</body>
+</html>
